@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | Prajwal Shrestha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" href="../fav.png">
+<link href="style.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:'Inter',sans-serif;
+background:#0f172a;
+color:#fff;
+overflow-x:hidden;
+
+background-image:
+
+radial-gradient(circle at top left,#2563eb22,transparent 30%),
+radial-gradient(circle at bottom right,#38bdf822,transparent 30%);
+
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+background:#2563eb;
+border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+background:#08101f;
+}
+
+/* Navbar */
+
+header{
+
+position:fixed;
+top:25px;
+left:50%;
+transform:translateX(-50%);
+width:92%;
+max-width:1250px;
+
+z-index:1000;
+
+}
+
+nav{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:16px 35px;
+
+border-radius:60px;
+
+background:rgba(15,23,42,.75);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.08);
+
+box-shadow:
+
+0 15px 45px rgba(0,0,0,.35);
+
+}
+
+.logo{
+
+font-size:24px;
+font-weight:700;
+letter-spacing:.5px;
+
+}
+
+.logo span{
+
+color:#60a5fa;
+
+}
+
+.nav-links{
+
+display:flex;
+gap:30px;
+
+}
+
+.nav-links a{
+
+text-decoration:none;
+color:#cbd5e1;
+font-size:15px;
+transition:.35s;
+
+}
+
+.nav-links a:hover{
+
+color:#60a5fa;
+
+}
+
+.btn{
+
+padding:12px 28px;
+border-radius:40px;
+background:#2563eb;
+color:white;
+text-decoration:none;
+transition:.35s;
+font-weight:600;
+
+}
+
+.btn:hover{
+
+background:#3b82f6;
+transform:translateY(-3px);
+
+}
+
+/* Hero */
+
+.hero{
+
+padding-top:180px;
+padding-bottom:80px;
+
+width:90%;
+max-width:1200px;
+margin:auto;
+text-align:center;
+
+}
+
+.hero span{
+
+color:#60a5fa;
+letter-spacing:3px;
+font-weight:600;
+text-decoration-color: #3b82f6;
+
+}
+
+.hero h1{
+
+font-size:68px;
+margin-top:15px;
+margin-bottom:18px;
+font-weight:800;
+
+line-height:1.1;
+
+}
+
+.hero p{
+
+max-width:700px;
+margin:auto;
+
+color:#94a3b8;
+font-size:18px;
+line-height:1.8;
+
+}
+
+/* Gallery */
+
+.gallery{
+
+width:90%;
+max-width:1300px;
+margin:70px auto 120px;
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(280px,1fr));
+
+gap:24px;
+
+}
+
+.card{
+
+position:relative;
+overflow:hidden;
+
+border-radius:24px;
+
+background:rgba(255,255,255,.04);
+
+border:1px solid rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+cursor:pointer;
+
+transition:.45s;
+
+min-height:260px;
+
+}
+
+.card img{
+
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+
+transition:.6s;
+
+}
+
+.card::before{
+
+content:"";
+
+position:absolute;
+inset:0;
+
+background:
+
+linear-gradient(
+to top,
+rgba(15,23,42,.95),
+rgba(15,23,42,.1));
+
+transition:.5s;
+
+z-index:1;
+
+}
+
+.info{
+
+position:absolute;
+
+left:25px;
+bottom:22px;
+
+z-index:2;
+
+opacity:0;
+
+transform:translateY(30px);
+
+transition:.45s;
+
+}
+
+.info h3{
+
+font-size:24px;
+
+margin-bottom:8px;
+
+}
+
+.info p{
+
+color:#dbeafe;
+font-size:15px;
+
+}
+
+.card:hover img{
+
+transform:scale(1.12);
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:
+0 20px 50px rgba(37,99,235,.35);
+
+}
+
+.card:hover::before{
+
+background:
+
+linear-gradient(
+to top,
+rgba(37,99,235,.9),
+rgba(15,23,42,.15));
+
+}
+
+.card:hover .info{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+.tall{
+
+grid-row:span 2;
+
+min-height:560px;
+
+}
+
+.wide{
+
+grid-column:span 2;
+
+}
+.wide{
+
+grid-column:span 2;
+min-height:260px;
+
+}
+
+.large{
+
+grid-column:span 2;
+grid-row:span 2;
+min-height:560px;
+
+}
+
+/* Floating Glow */
+
+.glow{
+
+position:fixed;
+width:500px;
+height:500px;
+border-radius:50%;
+
+background:#2563eb22;
+filter:blur(120px);
+
+z-index:-1;
+
+animation:float 10s ease-in-out infinite;
+
+}
+
+.glow.one{
+
+top:-150px;
+left:-100px;
+
+}
+
+.glow.two{
+
+bottom:-150px;
+right:-120px;
+
+animation-delay:4s;
+
+}
+
+@keyframes float{
+
+0%,100%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-40px);
+
+}
+
+}
+
+/* Footer */
+
+footer{
+
+padding:60px 20px;
+text-align:center;
+color:#94a3b8;
+
+border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+footer h2{
+
+font-size:30px;
+margin-bottom:10px;
+
+}
+
+footer p{
+
+max-width:650px;
+margin:auto;
+line-height:1.8;
+
+}
+
+/* Lightbox */
+
+.lightbox{
+
+position:fixed;
+inset:0;
+
+background:rgba(0,0,0,.92);
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+visibility:hidden;
+opacity:0;
+
+transition:.35s;
+
+z-index:9999;
+
+}
+
+.lightbox.active{
+
+visibility:visible;
+opacity:1;
+
+}
+
+.lightbox img{
+
+max-width:90%;
+max-height:85%;
+
+border-radius:18px;
+
+box-shadow:0 25px 80px rgba(0,0,0,.5);
+
+animation:zoom .4s;
+
+}
+
+@keyframes zoom{
+
+from{
+
+transform:scale(.8);
+opacity:0;
+
+}
+
+to{
+
+transform:scale(1);
+opacity:1;
+
+}
+
+}
+
+.close{
+
+position:absolute;
+top:40px;
+right:60px;
+
+font-size:45px;
+
+cursor:pointer;
+color:white;
+
+transition:.3s;
+
+}
+
+.close:hover{
+
+color:#60a5fa;
+
+}
+
+@media(max-width:900px){
+
+.hero h1{
+
+font-size:48px;
+
+}
+
+.wide,
+.large{
+
+grid-column:span 1;
+
+}
+
+.large,
+.tall{
+
+grid-row:span 1;
+min-height:320px;
+
+}
+
+nav{
+
+padding:15px 22px;
+
+}
+
+.nav-links{
+
+display:none;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.hero{
+
+padding-top:150px;
+
+}
+
+.hero h1{
+
+font-size:36px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+.logo{
+
+font-size:20px;
+color: '#60a5fa';
+
+}
+
+.btn{
+
+padding:10px 18px;
+font-size:14px;
+
+}
+}
+</style>
+</head>
+<body class="bg-[#0f172a] text-white">
+    <div id="pageLoader" class="page-loader" aria-live="polite" aria-label="Loading site">
+        <div class="page-loader__content">
+            <div class="page-loader__logo" aria-hidden="true">PR.</div>
+            <div style="display:inline-flex;align-items:center;gap:0.6rem;">
+                <div class="page-loader__text">Loading
+                    <span class="loader-dots" aria-hidden="true">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="glow one"></div>
+    <div class="glow two"></div>
+ <header>
+        <nav>
+            <div class="logo" ><a style="color: #60a5fa; text-decoration: none;" href="/">PR<span>.</span></a>
+            </div>
+        </nav>
+ </header>
+        <section class="hero">
+            <span>Prajwal Shrestha</span>
+            <h1>Gallery</h1>
+            <p>Explore some of my favourite moments, projects, certificates,events, achievements and memories presented.</p>
+
+        </section>
+
+   <section class="gallery">    <!-- Card 1 -->
+             <div class="card">
+             <img src="../pict.jpg" alt="Gallery Image 1">
+                <div class="info">
+                   <h3>Chiya Bari</h3>
+                   <p>Refreshment @Ilam</p>
+                </div>
+             </div>
+  
+    <!-- Card 2 -->
+    <div class="card tall">
+        <img src="../pic2.jpg" alt="Gallery Image 2">
+        <div class="info">
+            <h3>Antu Dadha</h3>
+            <p>Moments from my journey.</p>
+        </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+        <img src="../pic3.jpg" alt="Gallery Image 3">
+        <div class="info">
+            <h3>Hanuman Dhoka</h3>
+            <p>Basantapur Durbar Square</p>
+        </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card wide">
+        <img src="../pic4.jpg" alt="Gallery Image 4">
+        <div class="info">
+            <h3>Camera Man😅</h3>
+            <p>Moment From Sister's Engagement</p>
+        </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="card">
+        <img src="../pic1.jpg" alt="Gallery Image 5">
+        <div class="info">
+            <h3>Memories</h3>
+            <p>MOment of Grade 12</p>
+        </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="card">
+        <img src="../pic6.jpg" alt="Gallery Image 6">
+        <div class="info">
+            <h3>Farewell</h3>
+            <p>Academic Presentation</p>
+        </div>
+    </div>
+
+    <!-- Card 7 -->
+    <div class="card large">
+        <img src="../picture.jpg" alt="Gallery Image 7">
+        <div class="info">
+            <h3>Refreshment</h3>
+            <p>@ Patandhoka</p>
+        </div>
+    </div>
+
+    <!-- Card 8 -->
+    <div class="card">
+        <img src="../picture1.jpg" alt="Gallery Image 8">
+        <div class="info">
+            <h3>Pasport View </h3>
+            <p>Memorable Moments</p>
+        </div>
+    </div>
+
+ <!--
+    <div class="card">
+        <img src="../pic5.jpg" alt="Gallery Image 9">
+        <div class="info">
+            <h3>Learning</h3>
+            <p>Continuous Improvement</p>
+        </div>
+    </div>
+
+   
+    <div class="card wide">
+        <img src="images/gallery10.jpg" alt="Gallery Image 10">
+        <div class="info">
+            <h3>Creative Design</h3>
+            <p>UI / UX Inspiration</p>
+        </div>
+    </div>
+
+  
+    <div class="card">
+        <img src="images/gallery11.jpg" alt="Gallery Image 11">
+        <div class="info">
+            <h3>Event</h3>
+            <p>Networking & Collaboration</p>
+        </div>
+    </div>
+
+
+    <div class="card">
+        <img src="images/gallery12.jpg" alt="Gallery Image 12">
+        <div class="info">
+            <h3>Future Goals</h3>
+            <p>Always Learning, Always Growing</p>
+        </div>
+    </div>
+-->
+
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <img src="" id="lightbox-img" alt="Preview">
+</div>
+
+<footer>
+
+    <h2>Thank You for Visiting</h2>
+
+    <p>
+        Every picture tells a story. This gallery showcases some of my
+        projects, achievements, experiences, and memorable moments
+        throughout my learning journey.
+    </p>
+
+</footer>
+
+<script>
+    /* ==========================================
+   LIGHTBOX
+========================================== */
+
+const galleryCards = document.querySelectorAll(".card img");
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+const closeBtn = document.querySelector(".close");
+
+galleryCards.forEach((image)=>{
+
+    image.addEventListener("click",()=>{
+
+        lightbox.classList.add("active");
+        lightboxImg.src=image.src;
+        lightboxImg.alt=image.alt;
+
+        document.body.style.overflow="hidden";
+
+    });
+
+});
+
+/* Close Button */
+
+closeBtn.addEventListener("click",closeLightbox);
+
+/* Close by clicking outside */
+
+lightbox.addEventListener("click",(e)=>{
+
+    if(e.target===lightbox){
+
+        closeLightbox();
+
+    }
+
+});
+
+/* ESC Key */
+
+document.addEventListener("keydown",(e)=>{
+
+    if(e.key==="Escape"){
+
+        closeLightbox();
+
+    }
+
+});
+
+function closeLightbox(){
+
+    lightbox.classList.remove("active");
+
+    document.body.style.overflow="auto";
+
+}
+
+/* ==========================================
+   SCROLL REVEAL
+========================================== */
+
+const cards=document.querySelectorAll(".card");
+
+const observer=new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.style.opacity="1";
+entry.target.style.transform="translateY(0px)";
+
+}
+
+});
+
+},{
+threshold:.15
+});
+
+cards.forEach(card=>{
+
+card.style.opacity="0";
+card.style.transform="translateY(60px)";
+card.style.transition=".8s ease";
+
+observer.observe(card);
+
+});
+
+/* ==========================================
+   PARALLAX GLOW
+========================================== */
+
+document.addEventListener("mousemove",(e)=>{
+
+const glow1=document.querySelector(".glow.one");
+const glow2=document.querySelector(".glow.two");
+
+const x=e.clientX/window.innerWidth;
+const y=e.clientY/window.innerHeight;
+
+glow1.style.transform=`translate(${x*35}px,${y*35}px)`;
+glow2.style.transform=`translate(${-x*35}px,${-y*35}px)`;
+
+});
+
+/* ==========================================
+   NAVBAR SHADOW ON SCROLL
+========================================== */
+
+const navbar=document.querySelector("nav");
+
+window.addEventListener("scroll",()=>{
+
+if(window.scrollY>40){
+
+navbar.style.background="rgba(15,23,42,.92)";
+navbar.style.boxShadow="0 18px 45px rgba(0,0,0,.45)";
+
+}else{
+
+navbar.style.background="rgba(15,23,42,.75)";
+navbar.style.boxShadow="0 15px 45px rgba(0,0,0,.35)";
+
+}
+
+});
+
+/* ==========================================
+   IMAGE PRELOAD
+========================================== */
+
+galleryCards.forEach(img=>{
+
+const image=new Image();
+image.src=img.src;
+
+});
+
+/* ==========================================
+   END OF JAVASCRIPT
+========================================== */
+</script>
+    <script>
+        window.addEventListener('load', function () {
+            const loader = document.getElementById('pageLoader');
+            if (!loader) return;
+            document.body.classList.add('loader-complete');
+            setTimeout(function () {
+                loader.remove();
+            }, 650);
+        });
+    </script>
+
+</body>
+
+</html>

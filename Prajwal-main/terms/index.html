@@ -1,0 +1,498 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms | Prajwal</title>
+    <meta name="description" content="Terms and conditions for using Prajwal Shrestha's financial calculators and portfolio site.">
+    <meta name="keywords" content="Terms and conditions, Prajwal Shrestha, website terms, tax tool terms">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://prajwalshrestha2.com.np/terms">
+    <meta property="og:title" content="Terms | Prajwal Shrestha">
+    <meta property="og:description" content="Terms and conditions for using Prajwal Shrestha's financial calculators and portfolio site.">
+    <meta property="og:image" content="https://prajwalshrestha2.com.np/picture.jpg">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://prajwalshrestha2.com.np/terms">
+    <meta property="twitter:title" content="Terms | Prajwal Shrestha">
+    <meta property="twitter:description" content="Terms and conditions for using Prajwal Shrestha's financial calculators and portfolio site.">
+    <meta property="twitter:image" content="https://prajwalshrestha2.com.np/picture.jpg">
+    <link rel="icon" href="fav.png">
+    <link rel="canonical" href="https://prajwalshrestha2.com.np/terms">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .glass-card {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .nav-link {
+            color: #94a3b8;
+            transition: color 0.25s ease, background 0.25s ease;
+            text-decoration: none;
+        }
+        .nav-link:hover {
+            color: #60a5fa;
+        }
+        .nav-link.active {
+            color: #3b82f6;
+            font-weight: 700;
+        }
+        @keyframes modalOpen {
+            from {
+                opacity: 0;
+                transform: scale(0.95) translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+        @keyframes modalClose {
+            from {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+            to {
+                opacity: 0;
+                transform: scale(0.95) translateY(-20px);
+            }
+        }
+        @keyframes backdropFade {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+        @keyframes versionSlide {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        @keyframes scrollFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes scrollPulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.4);
+            }
+            70% {
+                box-shadow: 0 0 0 8px rgba(59, 130, 246, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(59, 130, 246, 0);
+            }
+        }
+        .animate-scroll-fade {
+            animation: scrollFadeIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+            opacity: 1;
+        }
+        .animate-scroll-pulse {
+            animation: scrollPulse 1.5s ease-out;
+        }
+        @keyframes scrollToTop {
+            from {
+                scroll-position-y: 100%;
+            }
+            to {
+                scroll-position-y: 0%;
+            }
+        }
+        .animate-modal-open {
+            animation: modalOpen 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+        }
+        .animate-modal-close {
+            animation: modalClose 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+        }
+        .animate-backdrop-in {
+            animation: backdropFade 0.3s ease forwards;
+        }
+        .animate-backdrop-out {
+            animation: backdropFade 0.3s ease reverse forwards;
+        }
+        .animate-version-slide {
+            animation: versionSlide 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+        }
+        .version-scroll-container {
+            scroll-behavior: smooth;
+        }
+        .version-item {
+            transition: all 0.3s ease;
+            border-radius: 8px;
+            padding-right: 12px;
+        }
+        .version-item:hover {
+            background: rgba(59, 130, 246, 0.1);
+            transform: translateX(4px);
+        }
+        #versionBtn {
+            transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        #versionBtn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+        }
+        #versionBtn:active {
+            transform: translateY(0);
+        }
+    </style>
+    <script>
+        if ('scrollRestoration' in history) {
+            history.scrollRestoration = 'manual';
+        }
+        window.addEventListener('load', function() {
+            window.scrollTo(0, 0);
+        });
+    </script>
+</head>
+<body class="bg-[#0f172a]">
+    <nav class="fixed top-4 left-1/2 z-50 glass-card rounded-[2rem] border border-slate-800 px-4 py-3 max-w-6xl w-[95%] -translate-x-1/2 transform">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <span class="text-xl font-bold text-blue-400"><a href="https://www.prajwalshrestha2.com.np/">PR.</a></span>
+            <button type="button" id="navToggle" class="md:hidden rounded-lg p-2 text-slate-300 hover:text-blue-400 focus:outline-none" aria-label="Toggle navigation">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+            <div id="navMenu" class="hidden absolute left-4 right-4 top-20 rounded-2xl border border-slate-800 bg-slate-950/95 p-4 shadow-xl md:static md:flex md:bg-transparent md:border-0 md:p-0 md:shadow-none">
+                <div class="flex flex-col gap-4 md:flex-row md:gap-8">
+                    <a href="/" class="nav-link">Home</a>
+                    <a href="/about/" class="nav-link">About</a>
+                    <a href="/tools/" class="nav-link">Tools</a>
+                    <a href="/contact/" class="nav-link">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="max-w-5xl mx-auto px-4 pt-32 pb-24 sm:px-6 lg:px-8">
+        <div class="terms-shell glass-card relative overflow-hidden p-8 sm:p-10 lg:p-12">
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(59,130,246,0.2),_transparent_35%),radial-gradient(circle_at_bottom_right,_rgba(16,185,129,0.16),_transparent_32%)]"></div>
+            <div class="relative z-10">
+                <div class="flex flex-col gap-4 w-full mb-7 lg:flex-row lg:items-end lg:justify-between scroll-reveal">
+                    <div class="max-w-2xl">
+                        <div class="hero-badge inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-3 py-1 text-sm font-semibold text-blue-300">
+                            <span class="text-base">⚖️</span>
+                            <span>Legal Overview</span>
+                        </div>
+                        <h1 class="terms-title mt-4 text-4xl sm:text-5xl font-bold leading-tight">Terms & <span class="text-blue-500">Conditions</span></h1>
+                        <p class="terms-intro mt-4 text-base sm:text-lg text-slate-300 leading-8">These terms explain how our tools, content, and financial calculators are intended to be used responsibly and transparently.</p>
+                        <!-- Mobile-only shorter description -->
+                        <p class="terms-intro-mobile mt-4 text-base text-slate-300 leading-7">Quick summary: tools provide estimates for planning — consult a professional for final decisions.</p>
+                    </div>
+                    <button id="versionToggle" type="button" class="inline-flex w-fit items-center justify-center gap-2 rounded-full border border-slate-700 bg-slate-800/80 px-4 py-2.5 text-sm font-semibold text-slate-200 shadow-lg shadow-slate-950/20 transition hover:border-blue-400 hover:bg-slate-700 hover:text-white md:ml-auto cursor-pointer" aria-label="Toggle translation">
+                        <span>ञ</span>
+                        <span id="translateLabel">ने</span>
+                    </button>
+                </div>
+
+                <div class="mt-6 grid gap-3 sm:gap-4 lg:grid-cols-2">
+                    <div class="term-card term-item">
+                        <div class="term-icon">📊</div>
+                        <div class="term-content">
+                            <p class="term-en"><strong>1. Tax Calculations:</strong> Logic follows NEPSE brokerage tiers. Rounding is applied based on specific 3rd-decimal criteria.</p>
+                            <p class="term-ne hidden nepali-font"><strong>१. कर गणना:</strong> तर्क NEPSE ब्रोकरेज तहहरू अनुसरण गर्दछ। ३औं दशमलवको आधारमा गोलाइ लागू गरिन्छ।</p>
+                        </div>
+                    </div>
+
+                    <div class="term-card term-item">
+                        <div class="term-icon">🧠</div>
+                        <div class="term-content">
+                            <p class="term-en"><strong>2. Ownership:</strong> All code and heritage archives are the intellectual property of Prajwal Shrestha.</p>
+                            <p class="term-ne hidden nepali-font"><strong>२. स्वामित्व:</strong> सबै कोड र सम्पदा अभिलेखहरू प्रज्वल श्रेष्ठको बौद्धिक सम्पत्ति हुन्।</p>
+                        </div>
+                    </div>
+
+                    <div class="term-card term-item">
+                        <div class="term-icon">🔎</div>
+                        <div class="term-content">
+                            <p class="term-en"><strong>3. Accuracy:</strong> All results are estimates and may vary based on data, assumptions, and rounding.</p>
+                            <p class="term-ne hidden nepali-font"><strong>३. शुद्धता:</strong> सबै नतिजा अनुमान हुन् र डेटा, मान्यताहरू, र गोलाइका आधारमा फरक हुन सक्छन्।</p>
+                        </div>
+                    </div>
+
+                    <div class="term-card term-item">
+                        <div class="term-icon">💡</div>
+                        <div class="term-content">
+                            <p class="term-en"><strong>4. Advice:</strong> This site is informational only and does not provide financial advice or guarantee outcomes.</p>
+                            <p class="term-ne hidden nepali-font"><strong>४. सलाह:</strong> यो साइट जानकारीमूलक हो र वित्तीय सल्लाह वा निश्चित परिणाम гаранति गर्दैन।</p>
+                        </div>
+                    </div>
+
+                    <div class="term-card term-item">
+                        <div class="term-icon">🔐</div>
+                        <div class="term-content">
+                            <p class="term-en"><strong>5. Privacy:</strong> Personal data is handled responsibly and is not sold to third parties.</p>
+                            <p class="term-ne hidden nepali-font"><strong>५. गोपनीयता:</strong> व्यक्तिगत डेटा जिम्मेवार तरीकाले ह्यान्डल गरिन्छ र तेस्रो पक्षलाई बेच्छैन।</p>
+                        </div>
+                    </div>
+
+                    <div class="term-card term-item">
+                        <div class="term-icon">✨</div>
+                        <div class="term-content">
+                            <p class="term-en"><strong>6. Updates:</strong> This site may be updated when there are changes in financial rules, tax rules, or features.</p>
+                            <p class="term-ne hidden nepali-font"><strong>६. अपडेटहरू:</strong> वित्तीय नियम, कर नियम, वा सुविधाहरूमा परिवर्तन हुँदा यो साइट अपडेट हुन सक्छ।</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-7 flex flex-col gap-2 border-t border-slate-700/70 pt-5 text-sm text-slate-400 sm:flex-row sm:items-center sm:justify-between">
+                    <span class="text-center sm:text-left">Last Updated: June 2026</span>
+                    <button id="versionBtn" type="button" class="w-fit rounded-full border border-slate-700 bg-slate-900/60 px-3 py-1 text-center transition hover:border-blue-400 hover:text-blue-300 cursor-pointer">Version 2.0 • Enhanced Terms</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Version History Modal -->
+    <div id="versionModal" class="hidden fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center p-4 animate-backdrop-in">
+        <div class="bg-slate-900 border border-slate-700 rounded-xl shadow-2xl max-w-md w-full max-h-96 overflow-hidden flex flex-col animate-modal-open">
+            <div class="bg-gradient-to-r from-slate-900 to-slate-800 border-b border-slate-700 px-6 py-4 flex items-center justify-between flex-shrink-0">
+                <h2 class="text-xl font-bold text-white">Version History</h2>
+                <button id="closeVersionModal" type="button" class="text-slate-400 hover:text-white hover:scale-110 transition-transform">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="px-6 py-5 space-y-3 overflow-y-auto version-scroll-container">
+                <!-- V2.0 Current -->
+                <div class="version-item version-scroll-item border-l-4 border-emerald-500 pl-4 py-3" style="animation-delay: 0s">
+                    <div class="flex items-center justify-between mb-1">
+                        <p class="text-emerald-400 font-bold text-lg">v2.0 • Enhanced Terms</p>
+                        <span class="text-xs bg-emerald-500/20 text-emerald-300 px-2 py-1 rounded-full font-semibold">LATEST</span>
+                    </div>
+                    <p class="text-slate-400 text-sm">July 2026</p>
+                    <p class="text-slate-300 text-sm mt-2 leading-relaxed">Complete redesign with version tracking, advanced modal animations, and improved user experience with visual indicators.</p>
+                </div>
+
+                <!-- V1.2 -->
+                <div class="version-item version-scroll-item border-l-4 border-blue-500 pl-4 py-3" style="animation-delay: 0.1s">
+                    <p class="text-blue-400 font-bold text-lg">v1.2 • Beta Release</p>
+                    <p class="text-slate-400 text-sm">May 2026</p>
+                    <p class="text-slate-300 text-sm mt-2 leading-relaxed">Enhanced features including Nepali language toggle and improved term card styling.</p>
+                </div>
+
+                <!-- V1.1 -->
+                <div class="version-item version-scroll-item border-l-4 border-cyan-500 pl-4 py-3" style="animation-delay: 0.15s">
+                    <p class="text-cyan-400 font-bold text-lg">v1.1 • Maintenance Update</p>
+                    <p class="text-slate-400 text-sm">April 2026</p>
+                    <p class="text-slate-300 text-sm mt-2 leading-relaxed">Bug fixes and performance improvements with enhanced term card animations.</p>
+                </div>
+
+                <!-- V1.0 -->
+                <div class="version-item version-scroll-item border-l-4 border-slate-600 pl-4 py-3" style="animation-delay: 0.2s">
+                    <p class="text-slate-300 font-bold text-lg">v1.0 • Initial Release</p>
+                    <p class="text-slate-500 text-sm">April 2026</p>
+                    <p class="text-slate-400 text-sm mt-2 leading-relaxed">Project launch with core terms framework and comprehensive legal documentation.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        document.addEventListener('contextmenu', function(e) {
+            e.preventDefault();
+        });
+    </script>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const toggle = document.getElementById('navToggle');
+        const menu = document.getElementById('navMenu');
+        const versionBtn = document.getElementById('versionBtn');
+        const versionModal = document.getElementById('versionModal');
+        const closeVersionModal = document.getElementById('closeVersionModal');
+        const translateToggle = document.getElementById('versionToggle');
+        const translateLabel = document.getElementById('translateLabel');
+        const termEn = document.querySelectorAll('.term-en');
+        const termNe = document.querySelectorAll('.term-ne');
+        const revealItems = document.querySelectorAll('.scroll-reveal, .term-card');
+
+        if (!toggle || !menu) return;
+
+        toggle.addEventListener('click', function () {
+            menu.classList.toggle('hidden');
+        });
+
+        menu.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', function () {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Version history modal
+        if (versionBtn && versionModal) {
+            versionBtn.addEventListener('click', function () {
+                // Show modal with animations
+                document.body.style.overflow = 'hidden';
+                versionModal.classList.remove('hidden');
+                versionModal.classList.add('animate-backdrop-in');
+                const modalBox = versionModal.querySelector('[class*="animate-modal"]');
+                if (modalBox) {
+                    modalBox.classList.remove('animate-modal-close');
+                    modalBox.classList.add('animate-modal-open');
+                }
+                // Reset scroll position to top with smooth animation
+                setTimeout(function () {
+                    const versionContent = versionModal.querySelector('.overflow-y-auto');
+                    if (versionContent) {
+                        // Smooth scroll animation
+                        const start = versionContent.scrollTop;
+                        const target = 0;
+                        const duration = 600; // 600ms smooth scroll
+                        const startTime = Date.now();
+
+                        function easeInOutCubic(t) {
+                            return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+                        }
+
+                        function animateScroll() {
+                            const currentTime = Date.now();
+                            const elapsed = currentTime - startTime;
+                            const progress = Math.min(elapsed / duration, 1);
+                            const easeProgress = easeInOutCubic(progress);
+
+                            versionContent.scrollTop = start + (target - start) * easeProgress;
+
+                            if (progress < 1) {
+                                requestAnimationFrame(animateScroll);
+                            }
+                        }
+
+                        animateScroll();
+                    }
+                }, 50);
+
+                // Set up scroll reveal animations for version items
+                setTimeout(function () {
+                    const versionItems = versionModal.querySelectorAll('.version-scroll-item');
+                    if (versionItems.length && 'IntersectionObserver' in window) {
+                        const observer = new IntersectionObserver(function (entries) {
+                            entries.forEach(function (entry) {
+                                if (entry.isIntersecting) {
+                                    entry.target.classList.add('animate-scroll-fade', 'animate-scroll-pulse');
+                                    observer.unobserve(entry.target);
+                                }
+                            });
+                        }, { 
+                            root: versionContent,
+                            threshold: 0.1 
+                        });
+
+                        versionItems.forEach(function (item) {
+                            item.classList.remove('animate-scroll-fade');
+                            observer.observe(item);
+                        });
+                    }
+                }, 100);
+            });
+        }
+
+        if (closeVersionModal && versionModal) {
+            closeVersionModal.addEventListener('click', function () {
+                // Reset animations on all items
+                const versionItems = versionModal.querySelectorAll('.version-scroll-item');
+                versionItems.forEach(function (item) {
+                    item.classList.remove('animate-scroll-fade', 'animate-scroll-pulse');
+                });
+
+                const modalBox = versionModal.querySelector('[class*="bg-slate-900"]');
+                versionModal.classList.add('animate-backdrop-out');
+                if (modalBox) {
+                    modalBox.classList.remove('animate-modal-open');
+                    modalBox.classList.add('animate-modal-close');
+                }
+                setTimeout(function () {
+                    versionModal.classList.add('hidden');
+                    versionModal.classList.remove('animate-backdrop-in', 'animate-backdrop-out');
+                    document.body.style.overflow = 'auto';
+                }, 300);
+            });
+        }
+
+        // Close modal when clicking outside
+        if (versionModal) {
+            versionModal.addEventListener('click', function (e) {
+                if (e.target === versionModal) {
+                    // Reset animations on all items
+                    const versionItems = versionModal.querySelectorAll('.version-scroll-item');
+                    versionItems.forEach(function (item) {
+                        item.classList.remove('animate-scroll-fade', 'animate-scroll-pulse');
+                    });
+
+                    const modalBox = versionModal.querySelector('[class*="bg-slate-900"]');
+                    versionModal.classList.add('animate-backdrop-out');
+                    if (modalBox) {
+                        modalBox.classList.remove('animate-modal-open');
+                        modalBox.classList.add('animate-modal-close');
+                    }
+                    setTimeout(function () {
+                        versionModal.classList.add('hidden');
+                        versionModal.classList.remove('animate-backdrop-in', 'animate-backdrop-out');
+                    }, 300);
+                }
+            });
+
+            // Add scroll animations to version items as user scrolls
+            const versionContent = versionModal.querySelector('.version-scroll-container');
+            if (versionContent) {
+                versionContent.addEventListener('scroll', function () {
+                    const versionItems = versionModal.querySelectorAll('.version-scroll-item');
+                    versionItems.forEach(function (item, index) {
+                        const rect = item.getBoundingClientRect();
+                        const containerRect = versionContent.getBoundingClientRect();
+                        
+                        // Check if item is in view
+                        if (rect.top < containerRect.bottom && rect.bottom > containerRect.top) {
+                            if (!item.classList.contains('animate-scroll-fade')) {
+                                setTimeout(function () {
+                                    item.classList.add('animate-scroll-fade', 'animate-scroll-pulse');
+                                }, index * 80);
+                            }
+                        }
+                    });
+                });
+            }
+        }
+
+        if (translateToggle) {
+            translateToggle.addEventListener('click', function () {
+                const isNepali = translateLabel.textContent.trim() === 'ने';
+                termEn.forEach(el => el.classList.toggle('hidden'));
+                termNe.forEach(el => el.classList.toggle('hidden'));
+                translateLabel.textContent = isNepali ? 'EN' : 'ने';
+            });
+        }
+
+        if ('IntersectionObserver' in window && revealItems.length) {
+            const observer = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('revealed');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.15 });
+
+            revealItems.forEach(item => observer.observe(item));
+        } else {
+            revealItems.forEach(item => item.classList.add('revealed'));
+        }
+    });
+</script>
+</body>
+</html>

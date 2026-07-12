@@ -1,0 +1,115 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="title" content="Prajwal Shrestha | CA Aspirant & Content Creator">
+    <meta name="description" content="Portfolio of Prajwal Shrestha, specializing in NEPSE financial analysis, transaction processing systems, and Pikha Lakhu cultural heritage documentation.">
+    <meta name="keywords" content="About Prajwal Shrestha, About CA, ICAN, share tax calculator, share , Share Calculator, Share calculator, NEPSE, Tax Tool, Web Developer, prajwal shrestha">
+    <meta name="author" content="Prajwal Shrestha">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://prajwalshrestha2.com.np/tax">
+    <meta property="og:title" content="Prajwal Shrestha | Financial Analyst & Creator">
+    <meta property="og:description" content="Explore my work in financial management and cultural architectural documentation.">
+    <meta property="og:image" content="https://prajwalshrestha2.com.np/picture.jpg">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://prajwalshrestha2.com.np/tax">
+    <meta property="twitter:title" content="Prajwal Shrestha | Financial Analyst & Creator">
+    <meta property="twitter:description" content="Explore my work in financial management and cultural architectural documentation.">
+    <meta property="twitter:image" content="https://prajwalshrestha2.com.np/picture.jpg">
+
+    <link rel="icon"  href="fav.png">
+    <link rel="canonical" href="https://prajwalshrestha2.com.np/tax/">
+    <title>Tax Tool | Prajwal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script>
+(function () {
+    const skeletonLoader = document.getElementById('skeletonLoader');
+    if (!skeletonLoader) return;
+
+    let loaderActive = false;
+    const loaderTimer = window.setTimeout(function () {
+        document.body.classList.add('skeleton-active', 'skeleton-locked');
+        loaderActive = true;
+    }, 1000);
+
+    const hideSkeleton = function () {
+        if (!loaderActive) return;
+
+        const onFadeEnd = function () {
+            skeletonLoader.classList.add('hidden');
+            document.body.classList.remove('skeleton-active', 'skeleton-locked');
+            skeletonLoader.removeEventListener('animationend', onFadeEnd);
+        };
+
+        skeletonLoader.addEventListener('animationend', onFadeEnd);
+        skeletonLoader.classList.add('fade-out');
+    };
+
+    window.addEventListener('load', function () {
+        window.clearTimeout(loaderTimer);
+        hideSkeleton();
+    });
+
+    if (document.readyState === 'complete') {
+        window.clearTimeout(loaderTimer);
+        hideSkeleton();
+    }
+})();
+</script>
+<script src="script.js"></script>
+<script>
+(function () {
+    const skeletonLoader = document.getElementById('skeletonLoader');
+    if (!skeletonLoader) return;
+
+    let loaderActive = false;
+    const loaderTimer = window.setTimeout(function () {
+        document.body.classList.add('skeleton-active', 'skeleton-locked');
+        loaderActive = true;
+    }, 1000);
+
+    const hideSkeleton = function () {
+        if (!loaderActive) return;
+
+        const onFadeEnd = function () {
+            skeletonLoader.classList.add('hidden');
+            document.body.classList.remove('skeleton-active', 'skeleton-locked');
+            skeletonLoader.removeEventListener('animationend', onFadeEnd);
+        };
+
+        skeletonLoader.addEventListener('animationend', onFadeEnd);
+        skeletonLoader.classList.add('fade-out');
+    };
+
+    window.addEventListener('load', function () {
+        window.clearTimeout(loaderTimer);
+        hideSkeleton();
+    });
+
+    if (document.readyState === 'complete') {
+        window.clearTimeout(loaderTimer);
+        hideSkeleton();
+    }
+})();
+</script>
+
+    <script>
+        window.addEventListener('load', function () {
+            const loader = document.getElementById('pageLoader');
+            if (!loader) return;
+            document.body.classList.add('loader-complete');
+            setTimeout(function () {
+                loader.remove();
+            }, 650);
+        });
+    </script>
+</body>
+</html>
+
+

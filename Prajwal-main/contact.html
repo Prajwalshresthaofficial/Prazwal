@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prajwal | Contact</title>
+    <meta name="description" content="Get in touch with Prajwal Shrestha for financial tools, creative projects, or career inquiries.">
+    <meta name="keywords" content="Contact Prajwal Shrestha, financial tools, CA aspirant contact, web developer contact">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://prajwalshrestha2.com.np/contact">
+    <meta property="og:title" content="Contact | Prajwal Shrestha">
+    <meta property="og:description" content="Get in touch with Prajwal Shrestha for financial tools, creative projects, or career inquiries.">
+    <meta property="og:image" content="https://prajwalshrestha2.com.np/picture.jpg">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://prajwalshrestha2.com.np/contact">
+    <meta property="twitter:title" content="Contact | Prajwal Shrestha">
+    <meta property="twitter:description" content="Get in touch with Prajwal Shrestha for financial tools, creative projects, or career inquiries.">
+    <meta property="twitter:image" content="https://prajwalshrestha2.com.np/picture.jpg">
+    <link rel="icon" href="fav.png">
+    <link rel="canonical" href="https://prajwalshrestha2.com.np/contact/">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .glass-card {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .nav-link {
+            color: #94a3b8;
+            transition: color 0.25s ease, background 0.25s ease;
+            text-decoration: none;
+        }
+        .nav-link:hover {
+            color: #60a5fa;
+        }
+        .nav-link.active {
+            color: #3b82f6;
+            font-weight: 700;
+        }
+        body {
+            overflow: hidden;
+            height: 100%;
+        }
+        .contact-skeleton {
+            align-items: flex-start;
+            justify-content: center;
+            padding-top: 6.5rem;
+            padding-bottom: 2rem;
+        }
+        .contact-skeleton .skeleton-nav-shell {
+            top: 1rem;
+        }
+        .contact-skeleton .skeleton-shell {
+            margin-top: 5rem;
+        }
+        @media (max-width: 640px) {
+            .contact-skeleton {
+                padding-top: 8rem !important;
+            }
+            .contact-skeleton .skeleton-shell {
+                margin-top: 0.5rem !important;
+            }
+        }
+    </style>
+    <script>
+(function () {
+    const skeletonLoader = document.getElementById('skeletonLoader');
+    if (!skeletonLoader) return;
+
+    let loaderActive = false;
+    const loaderTimer = window.setTimeout(function () {
+        document.body.classList.add('skeleton-active', 'skeleton-locked');
+        loaderActive = true;
+    }, 1000);
+
+    const hideSkeleton = function () {
+        if (!loaderActive) return;
+
+        const onFadeEnd = function () {
+            skeletonLoader.classList.add('hidden');
+            document.body.classList.remove('skeleton-active', 'skeleton-locked');
+            skeletonLoader.removeEventListener('animationend', onFadeEnd);
+        };
+
+        skeletonLoader.addEventListener('animationend', onFadeEnd);
+        skeletonLoader.classList.add('fade-out');
+    };
+
+    window.addEventListener('load', function () {
+        window.clearTimeout(loaderTimer);
+        hideSkeleton();
+    });
+
+    if (document.readyState === 'complete') {
+        window.clearTimeout(loaderTimer);
+        hideSkeleton();
+    }
+})();
+</script>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const toggle = document.getElementById('navToggle');
+        const menu = document.getElementById('navMenu');
+        if (!toggle || !menu) return;
+
+        toggle.addEventListener('click', function () {
+            menu.classList.toggle('hidden');
+        });
+
+        menu.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', function () {
+                menu.classList.add('hidden');
+            });
+        });
+    });
+</script>
+
+    <script>
+        window.addEventListener('load', function () {
+            const loader = document.getElementById('pageLoader');
+            if (!loader) return;
+            document.body.classList.add('loader-complete');
+            setTimeout(function () {
+                loader.remove();
+            }, 650);
+        });
+    </script>
+</body>
+</html>
+
